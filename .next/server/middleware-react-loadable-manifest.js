@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"index.tsx -> @/components/ParticleBackground\":{\"id\":\"index.tsx -> @/components/ParticleBackground\",\"files\":[\"static/chunks/src_components_ParticleBackground_tsx.js\"]}}"
